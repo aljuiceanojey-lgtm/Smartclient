@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "voidx",
+  "version": "1.0.0",
+  "name": "Void X",
+  "description": "Premium black hole themed Crystal PvP client.",
+  "authors": [
+    "VoidX"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.voidx.VoidX"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
